@@ -1,0 +1,30 @@
+WEBVTT
+
+00:00:00.390 --> 00:00:02.100
+Say an agent is about to make
+
+00:00:02.110 --> 00:00:04.280
+the wrong change
+to a customer record.
+
+00:00:05.330 --> 00:00:07.770
+You hit Stop,
+but the agent is still running.
+
+00:00:10.060 --> 00:00:11.990
+I built a simulation
+to show what happens
+
+00:00:12.010 --> 00:00:14.900
+when the service checks permission
+again right before saving.
+
+00:00:17.980 --> 00:00:19.260
+Once you remove access,
+
+00:00:19.270 --> 00:00:20.690
+the late save is blocked
+
+00:00:20.710 --> 00:00:22.510
+and the original record
+stays intact.

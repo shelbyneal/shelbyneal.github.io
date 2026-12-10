@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.330 --> 00:00:03.100
+More property data takes time to collect.
+
+00:00:03.660 --> 00:00:07.100
+I wanted to see whether a model with
+fewer inputs was worth testing.
+
+00:00:07.390 --> 00:00:10.550
+I cleaned 438 Fairfax County
+property records
+
+00:00:10.550 --> 00:00:11.950
+and compared two models.
+
+00:00:12.410 --> 00:00:15.170
+The smaller one still explained
+more than 90 percent
+
+00:00:15.180 --> 00:00:16.900
+of the variation in those records.
+
+00:00:17.740 --> 00:00:20.490
+That gives an analyst a simpler model
+to test on new data
+
+00:00:20.500 --> 00:00:22.420
+before investing in more inputs.

@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.510 --> 00:00:02.200
+A small fix to one tool
+
+00:00:02.220 --> 00:00:04.410
+shouldn’t mean redeploying
+the whole workspace.
+
+00:00:05.260 --> 00:00:06.660
+I built a shared workspace
+
+00:00:06.680 --> 00:00:08.560
+where each tool can ship
+on its own.
+
+00:00:09.490 --> 00:00:11.030
+Here, I update the query tool
+
+00:00:11.040 --> 00:00:12.560
+without touching the others.
+
+00:00:16.050 --> 00:00:17.620
+The tools release separately,
+
+00:00:17.630 --> 00:00:20.240
+but the same service still checks
+who can do what.

@@ -1,0 +1,27 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:01.660
+When a report is slow,
+
+00:00:01.940 --> 00:00:04.430
+upgrading the database
+is an expensive guess.
+
+00:00:05.360 --> 00:00:08.020
+I built a tool that reads
+a saved Postgres query plan
+
+00:00:08.040 --> 00:00:09.610
+without rerunning the query.
+
+00:00:11.730 --> 00:00:14.020
+Here, it flags a sort
+that had to use disk.
+
+00:00:17.660 --> 00:00:19.420
+Now the team can test
+a targeted change
+
+00:00:19.430 --> 00:00:21.500
+before spending more
+on infrastructure.
