@@ -17,10 +17,9 @@
 .film-card-link{transition-property:border-color}
 /* Keep the films as authored; theme only the page and player surround. */
 :root[data-theme=light]{color-scheme:light;--bg:#f6f8fc;--panel:#fff;--ink:#172840;--muted:#435571;--rule:#8798b2;--accent:#075568;--warm:#864107}
-:root[data-theme=light] body{background:radial-gradient(ellipse 75rem 34rem at 20% 1%,#e2ebfa,transparent 72%)}
-:root[data-theme=light] .edition-college{--accent:#5c3180;background:radial-gradient(ellipse 68rem 34rem at 42% 0%,#efe7fa,transparent 72%)}
-:root[data-theme=light] .edition-lab{background:radial-gradient(ellipse 70rem 38rem at 15% 2%,#e5effa,transparent 72%)}
-:root[data-theme=light] :is(.hero,.collection-hero,.lab-intro) h1{background:linear-gradient(107deg,#172840 8%,var(--accent) 66%,#61378b);background-clip:text;color:transparent}
+/* One light backdrop and blue heading treatment across sections. */
+:root[data-theme=light] body{background:radial-gradient(ellipse 75rem 34rem at 20% 0,#e2ebfa,transparent 72%)}
+:root[data-theme=light] :is(.hero,.collection-hero,.lab-intro) h1{background:linear-gradient(107deg,#172840 8%,var(--accent) 66%,#2b568a);background-clip:text;color:transparent}
 :root[data-theme=light] .lab-intro .label{color:var(--accent)}
 :root[data-theme=light] .button.primary,:root[data-theme=light] .skip{background:var(--accent);border-color:var(--accent);color:#fff}
 :root[data-theme=light] .button.primary:hover{background:#253d61;border-color:#253d61;color:#fff}
@@ -29,6 +28,7 @@
 :root[data-theme=light] [data-color=mint]{--project-tone:#1b604a}
 :root[data-theme=light] [data-color=gold]{--project-tone:#775008}
 :root[data-theme=light] [data-color=coral]{--project-tone:#933b28}
+:root[data-theme=light] .edition-college :is(.film-card,.feature-intro)[data-color]{--project-tone:var(--accent)}
 :root[data-theme=light] .feature-intro .label,:root[data-theme=light] .film-meta{color:var(--project-tone,var(--accent))}
 :root[data-theme=light] .film-card-copy{border-color:var(--project-tone,var(--accent))}
 :root[data-theme=light] .film-card-link,:root[data-theme=light] .lab-film,:root[data-theme=light] .project-context,:root[data-theme=light] .project-card{background:var(--panel);border-color:var(--rule);box-shadow:none}
