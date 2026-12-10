@@ -16,7 +16,6 @@
 :root{--bg:#101626;--panel:#19243b;--ink:#edf4ff;--muted:#c1cde0;--rule:#455774;--accent:#93e9ff;--warm:#ffe0a3}
 /* One dark page backdrop, anchored at the top regardless of page length. */
 body{min-height:100vh;background:radial-gradient(ellipse 75rem 34rem at 20% 0,#1b2c4d 0%,transparent 72%)}
-.edition-college{--accent:#d9bfff}
 .button,.modes button{border-radius:.5rem}
 .button.primary,.modes button[aria-pressed=true],.skip{color:#101626}
 .button.primary:hover{background:#eff8ff;border-color:#eff8ff}
@@ -182,3 +181,27 @@ body{min-height:100vh;background:radial-gradient(ellipse 75rem 34rem at 20% 0,#1
 .lab-feature .film-poster{border:1px solid #6b5e89}
 .lab-feature .film-poster img{opacity:.96}
 @media(max-width:590px){.feature-intro .lede{line-height:1.48}.project-story{margin-top:.3rem}.project-story .project-context{margin-top:-.55rem}.film-card-copy h3{font-size:1.22rem}}
+
+/* College Work uses the same dark UI accent as the rest of the portfolio.
+   Artwork and light mode are intentionally independent of the dark UI. */
+:root:not([data-theme=light]) .edition-college .collection-hero h1{
+  background-image:linear-gradient(107deg,#f6f9ff 8%,var(--accent) 77%,#b4d7ff)
+}
+:root:not([data-theme=light]) .edition-college :is(.film-card,.feature-intro)[data-color]{
+  --project-tone:var(--accent)
+}
+
+/* Keep wrapped headings compact without shrinking mobile touch targets. */
+@media(max-width:590px){
+  header.mast{row-gap:0;padding-block:.55rem}
+  header.mast nav{row-gap:0;column-gap:.25rem;justify-self:stretch;justify-content:space-between}
+  header.mast nav a{min-inline-size:44px;font-size:.9rem;white-space:nowrap}
+  main :is(.hero,.lab-intro,.collection-hero,.feature-intro,.notes-header,.note-head){
+    padding-block-start:clamp(1.4rem,5.2vw,1.9rem)
+  }
+  main :is(.hero,.lab-intro,.collection-hero,.feature-intro,.notes-header,.note-head) h1{
+    line-height:.98;margin-bottom:.75rem
+  }
+  main .note-head .note-byline{margin-block-start:1rem;padding-block-start:.75rem}
+  .film-card-copy h3{line-height:1.08}
+}
