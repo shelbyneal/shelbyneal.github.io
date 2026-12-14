@@ -41,7 +41,7 @@
 .note-flow strong,.note-flow span{display:block}
 .note-flow li+li{border-inline-start:1px solid var(--rule);padding-inline-start:1rem}
 .note-end{border-top:1px solid var(--rule);margin-top:2.4rem!important;padding-block:1.1rem 1.5rem}
-@media(max-width:800px){.notes-index,.note-layout{grid-template-columns:minmax(0,1fr)}.note-contents{grid-column:1;grid-row:1;max-width:45rem}.note-prose{grid-row:2}.notes-aside{grid-row:1}}
+@media(max-width:800px){.notes-index,.note-layout{grid-template-columns:minmax(0,1fr)}.note-contents{grid-column:1;grid-row:1;max-width:45rem}.note-prose{grid-row:2}.notes-aside{grid-row:auto}}
 @media(max-width:480px){.note-flow{grid-template-columns:1fr}.note-flow li+li{border-inline-start:0;padding-inline-start:0;border-block-start:1px solid var(--rule);padding-block-start:.8rem}}
 
 /* Keep the article and its navigation together as a single reading surface. */
